@@ -1,7 +1,11 @@
-import React from "react";
+import ChatTailwind from "./components/chat";
 
 function App() {
-  return <div>App</div>;
+  return (
+    <div>
+      <ChatTailwind />
+    </div>
+  );
 }
 
 export default App;
